@@ -76,9 +76,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const mcdermottVideoContainer = document.getElementById('mcdermott-video-container');
     const tamuCommencementCollageContainer = document.getElementById('tamu-commencement-collage-container');
     const capstoneCollageContainer = document.getElementById('capstone-collage-container');
-    const turboCollageContainer = document.getElementById('turbo-collage-container');
+    const turboCollage2025Container = document.getElementById('turbo-collage-2025-container');
+    const turboCollage2026Container = document.getElementById('turbo-collage-2026-container');
 
-    if (!eventCards || !eventDetails || !eventTitle || !eventDescription || !eventLink || !cyberautoCollageContainer || !mcdermottVideoContainer || !capstoneCollageContainer) {
+    if (!eventCards || !eventDetails || !eventTitle || !eventDescription || !eventLink || !cyberautoCollageContainer || !mcdermottVideoContainer || !tamuCommencementCollageContainer || !capstoneCollageContainer || !turboCollage2025Container || !turboCollage2026Container) {
         console.error('Event section elements not found');
         return;
     }
@@ -117,7 +118,14 @@ document.addEventListener('DOMContentLoaded', function() {
             description:
                 'I attended the 2025 Turbo Machinery Symposium hosted by Texas A&M University, an annual event that brings together professionals and experts in engineering and technology fields from companies such as Baker Hughes, Halliburton, Schlumberger, and Hitachi. The symposium featured keynote speakers, technical sessions, and networking opportunities for attendees to connect with others working in similar fields. It was a valuable experience that allowed me to learn about cutting-edge technologies and developments in turbo machinery, as well as connect with industry professionals and gain insights into recent and ongoing projects. The following professional photos were taken during the symposium, where I had the opportunity to network with professionals and attend various sessions on topics such as gas turbines, compressors, and other related technologies.',
             link: 'https://tps.tamu.edu/',
-            mediaType: 'turbo-collage'
+            mediaType: 'turbo-collage-2025'
+        },
+        'turbo-machinery-symposium-2026': {
+            title: '2026 Turbo Machinery Symposium',
+            description:
+                'I attended the 2026 Turbo Machinery Symposium hosted by Texas A&M University, an annual event which continued to bring together professionals and experts in engineering and technology fields from leading companies such as Ethos Energy, Siemens, and ABB. The symposium included keynote speeches, technical sessions, and networking events, providing valuable insights into the latest advancements in various fields of engineering, including turbo machinery, mechanical and electrical engineering, and control systems. I had the opportunity to engage with industry professionals, discuss ongoing projects, and expand my knowledge in areas such as gas turbines, compressors, and related technologies.',
+            link: 'https://tps.tamu.edu/',
+            mediaType: 'turbo-collage-2026'
         }
     };
 
@@ -140,10 +148,8 @@ document.addEventListener('DOMContentLoaded', function() {
         mcdermottVideoContainer.hidden = selectedEvent.mediaType !== 'mcdermott-video';
         tamuCommencementCollageContainer.hidden = selectedEvent.mediaType !== 'tamu-commencement-collage';
         capstoneCollageContainer.hidden = selectedEvent.mediaType !== 'capstone-collage';
-
-        if (turboCollageContainer) {
-            turboCollageContainer.hidden = selectedEvent.mediaType !== 'turbo-collage';
-        }
+        turboCollage2025Container.hidden = selectedEvent.mediaType !== 'turbo-collage-2025';
+        turboCollage2026Container.hidden = selectedEvent.mediaType !== 'turbo-collage-2026';
 
         // Reveal the white box that holds the details
         document.getElementById('event-card').hidden = false;
