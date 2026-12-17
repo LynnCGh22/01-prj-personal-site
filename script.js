@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', function() {
         'turbo-machinery-symposium-2026': {
             title: '2026 Turbo Machinery Symposium',
             description:
-                'I attended the 2026 Turbo Machinery Symposium hosted by Texas A&M University, an annual event which continued to bring together professionals and experts in engineering and technology fields from leading companies such as Ethos Energy, Siemens, and ABB. The symposium included keynote speeches, technical sessions, and networking events, providing valuable insights into the latest advancements in various fields of engineering, including turbo machinery, mechanical and electrical engineering, and control systems. I had the opportunity to engage with industry professionals, discuss ongoing projects, and expand my knowledge in areas such as gas turbines, compressors, and related technologies.',
+                'I attended the 2026 Turbo Machinery Symposium hosted by Texas A&M University, an annual event which continued to bring together professionals and experts in engineering and technology fields from leading companies such as Honeywell, Schneider Electric, Emerson, Siemens, and ABB. The symposium included keynote speeches, technical sessions, and networking events, providing valuable insights into the latest advancements in various fields of engineering, including turbo machinery, mechanical and electrical engineering, and control systems. I had the opportunity to engage with industry professionals, discuss ongoing projects, and expand my knowledge in areas such as gas turbines, compressors, and related technologies.',
             link: 'https://tps.tamu.edu/',
             mediaType: 'turbo-collage-2026'
         }
